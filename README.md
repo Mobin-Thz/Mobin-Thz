@@ -1,107 +1,54 @@
-<!-- GitHub Profile README -->
+<img align="right" width="26%" src="./caffeinated-skeleton.png" alt="My hooded skeleton debugging code in lime-green terminal glasses">
 
-<h1 align="center">Hey, I'm Mobin 👋</h1>
-<p align="center">
-  🚀 Passionate .NET Backend Developer
-</p>
+# Mobin Taherzadeh
 
-<hr>
+**.NET Backend Developer** &nbsp; · &nbsp; Computer Science at IUST
 
-<!-- GitHub Trophies -->
-## 🏆 GitHub Trophies
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Mobin-Thz&theme=monokai&margin-w=10&margin-h=15&no-bg=true&no-frame=true" />
-</p>
-
-<hr>
-
-<!-- Tech Stack -->
-## 💻 Tech Stack
-
-### ⚙️ Core
 <p>
-  <img src="https://img.shields.io/badge/-C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/-.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/-ASP.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white" />
+  <a href="https://www.linkedin.com/in/mobin-taherzadeh-a7ba801bb/"><img height="24" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square"></a>
+  &nbsp;
+  <a href="mailto:mobintaherzadeh@gmail.com"><img height="24" alt="Email" src="https://img.shields.io/badge/Email-424A60?style=flat-square&logo=gmail&logoColor=white"></a>
+  &nbsp;
+  <a href="https://t.me/mobin_thz"><img height="24" alt="Telegram" src="https://img.shields.io/badge/Telegram-168ACD?style=flat-square&logo=telegram&logoColor=white"></a>
 </p>
 
-## 📐 System Design & Architecture
-<p>
-  <img src="https://img.shields.io/badge/-OOP-4169E1?style=for-the-badge&logo=visual-studio&logoColor=white" />
-  <img src="https://img.shields.io/badge/-SOLID-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Design%20Patterns-47A248?style=for-the-badge&logo=uml&logoColor=white" />
-  <img src="https://img.shields.io/badge/-CQRS-FF6C37?style=for-the-badge&logo=dotnet&logoColor=white" />
-</p>
+Hey, I’m Mobin 👋 I build web APIs with C# and ASP.NET Core. I’m especially interested in what happens when a request goes sideways.
 
-### 🗄️ Databases
-<p >
-  <img src="https://img.shields.io/badge/-SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" />
-  <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-</p>
+<br clear="right">
 
-### 🧱 ORMs
-<p >
-  <img src="https://img.shields.io/badge/-Entity%20Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-</p>
+> ☕ **One coffee, two requests.** You order a coffee, the server saves the order, and your connection drops before you get a confirmation. You tap “Order” again. How does the API know you’re retrying and don’t actually want a second coffee?
 
-### 🛠️ Tools
-<p >
-  <img src="https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<details>
+  <summary>How I’d handle the retry</summary>
 
-</p>
+I’d give each order an **idempotency key**. The app reuses the key when it retries and generates a new one when you order another coffee. On the server, I’d save the key with the order and enforce uniqueness per customer in the database. Even if both requests arrive together, only one order can be created.
 
-### 📊 Monitoring
-<p>
-  <img src="https://img.shields.io/badge/-Serilog-8A2BE2?style=for-the-badge&logo=nuget&logoColor=white" />
-</p>
+</details>
 
-### ➕ Extras
-<p >
-  <img src="https://img.shields.io/badge/-Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
-</p>
+### What I work on
 
-<!-- About Me -->
-<hr>
+- **Backend architecture** · I build layered applications and keep business rules separate from HTTP and database code so I can test them independently.
+- **Data and caching** · I work with relational databases, document stores, and Redis. I’m interested in what can safely come from a cache and what needs a fresh read.
+- **Linux and hardware** · I use Docker to package applications and work with Linux and Raspberry Pi. I’m curious about how services behave when memory and CPU are limited.
 
-## 👨‍💻 About Me
-
-- 🧠 Backend dev focused on .NET, C#, and Web APIs  
-- 🔧 Building clean, layered, testable apps  
-- 🏗️ Interested in async programming, and scalable architecture  
-- 📚 Currently focusing on design patterns  
-
-<!-- Stats -->
-<hr>
-
-## 🔥 GitHub Stats & Activity
+### 🔥 GitHub activity
 
 <p align="center">
-  <img width="350" src="https://github-readme-stats.vercel.app/api?username=Mobin-Thz&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true" />
-  &nbsp;&nbsp;
-  <img width="350" src="https://streak-stats.demolab.com?user=Mobin-Thz&theme=radical&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
+  <img width="50%" src="https://streak-stats.demolab.com/?user=Mobin-Thz&theme=tokyonight&hide_border=true&background=161922&ring=B2F43C&fire=B2F43C&currStreakLabel=B2F43C&sideLabels=F5EEDF&currStreakNum=F5EEDF&sideNums=F5EEDF&dates=B7BCCA" alt="Total contributions, current streak, and longest streak">
+  <img width="47.5%" src="https://github-readme-stats.vercel.app/api?username=Mobin-Thz&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&include_all_commits=true&custom_title=GitHub%20Stats&card_width=470&bg_color=161922&title_color=B2F43C&icon_color=B2F43C&text_color=F5EEDF" alt="GitHub commits, pull requests, issues, stars, and contributions">
 </p>
+
+### My toolbox
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mobin-Thz&layout=compact&theme=radical&langs_count=6&hide_border=true" width="420" alt="Top Languages" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,mongodb,redis,docker,linux,raspberrypi,git,postman&theme=dark" alt="C#, .NET, PostgreSQL, MongoDB, Redis, Docker, Linux, Raspberry Pi, Git, and Postman">
 </p>
 
-<!-- Connect -->
-<hr>
+<details>
+  <summary>More tools and topics I’m exploring</summary>
 
-## 🌐 Connect With Me
+- **Data access** · SQL Server and Entity Framework Core
+- **API documentation and logging** · Swagger and Serilog
+- **Currently studying** · Design patterns, SOLID principles, asynchronous programming, and when to use CQRS
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mobin-taherzadeh-a7ba801bb/">
-    <img src="https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:mobintaherzadeh@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://t.me/mobin_thz">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
-  </a>
-</p>
+</details>
