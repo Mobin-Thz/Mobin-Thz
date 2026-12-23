@@ -1,6 +1,6 @@
-<img align="right" width="26%" src="./caffeinated-skeleton.png" alt="My hooded skeleton debugging code in lime-green terminal glasses">
-
 # Mobin Taherzadeh
+
+<img align="right" width="20%" src="./caffeinated-skeleton.png" alt="My hooded skeleton debugging code in lime-green terminal glasses">
 
 **.NET Backend Developer** &nbsp; · &nbsp; Computer Science at IUST
 
